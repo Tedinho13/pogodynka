@@ -4,7 +4,67 @@
     box-sizing: border-box;
 }
 
+:root {
+    --lightblue-color: #106fc7;
+    --lightblue-color-2: #065bac;
+}
+
 html {
     font-size: 62.5%;
     font-family: 'Inter Tight';
+}
+
+body {
+    padding: 2rem;
+    background-image: url("/img/cloudy-vertical.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+/* WYSZUKIWARKA */
+
+.form {
+    display: flex;
+    justify-content: center;
+}
+
+.form__input, .form__submit {
+    padding: .6rem .9rem;
+}
+
+.form__input {
+    font-family: inherit;
+    outline: none;
+    border: 2px solid #ddd;
+}
+
+.form__input:focus {
+    border: 2px solid var(--lightblue-color);
+}
+
+.form__submit {
+    border: none;
+    background-color: var(--lightblue-color);
+    color: #fff;
+}
+
+.form__submit:active {
+    background-color: var(--lightblue-color-2);
+}
+
+/* WYNIKI WYSZUKIWANIA */
+
+.results {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding: 2rem;
+    color: #ddd;
+    background-color: rgba(0,0,0,.3);
+}
+
+.results__temp, .results__desc {
+    font-size: 1.2rem;
 }
