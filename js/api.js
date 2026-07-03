@@ -1,4 +1,4 @@
-export const APIkey = import.meta.env.VITE_API_KEY;
+export const APIkey = "81dad76da146a6922b8ef41f70c5cdb7";
 
 export async function fetchData(url) {
   const res = await fetch(url);
