@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,16 +8,22 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script defer src="js/script.js" type="module"></script>
+    <script defer src="js/controller.js" type="module"></script>
 </head>
 <body>
     <form class="form">
-        <input class="form__input" type="text" placeholder="Wpisz miasto" aria-label="Wpisz miasto">
+        <div class="input-container">
+            <input class="form__input" type="text" placeholder="Wpisz miasto" aria-label="Wpisz miasto">
+
+            <ul class="autocompletion-box">
+            </ul>
+        </div>
         <button class="form__submit">Szukaj</button>
     </form>
+    
 
-    <div class="results">
+    <main class="results">
         <div class="loader"></div>
-    </div>
+    </main>
 </body>
 </html>
