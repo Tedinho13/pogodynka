@@ -16,6 +16,7 @@ import {
 
 const input = document.querySelector(".form__input");
 const form = document.querySelector(".form");
+const loader = document.querySelector(".loader");
 const autocompletionBox = document.querySelector(".autocompletion-box");
 
 const updateInput = (e) => {
